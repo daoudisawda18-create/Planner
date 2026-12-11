@@ -3,8 +3,8 @@
   "short_name": "Planner",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#0d1914",
-  "theme_color": "#0d1914",
+  "background_color": "#eeeae3",
+  "theme_color": "#eeeae3",
   "lang": "fr",
   "icons": [
     {
